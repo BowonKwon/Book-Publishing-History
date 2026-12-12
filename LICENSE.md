@@ -5,7 +5,7 @@
 Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
 
 - Statistical values drawn from published tables are facts and are cited to their sources; rights in the original publications remain with their holders.
-- Counts made from the ISTC (British Library, Incunabula Short Title Catalogue data release 2025) are derived from data licensed CC BY-NC 4.0. No ISTC records are republished here; reusers of the ISTC count files should also observe the terms of the source.
+- **Exception — the three ISTC files** (`istc_audit.csv`, `istc_editions_by_place.csv`, `istc_editions_by_year_language.csv`, in `data/` and `docs/data/`) are released under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0), https://creativecommons.org/licenses/by-nc/4.0/, the license of their source (British Library, Incunabula Short Title Catalogue data release 2025). No ISTC records are republished here, only counts made for this site. These terms apply from the commit of 12 December 2026. Material published in earlier commits remains under the terms it carried then (CC BY 4.0). · ISTC 집계 파일 셋은 원자료와 같은 CC BY-NC 4.0 이다. 레코드는 싣지 않고 집계만 싣는다.
 - Counts made from VD16–VD18 (Staatsbibliothek zu Berlin), the STCN (KB, National Library of the Netherlands), and the Fink-Jensen "Book Titles per Capita" table rest on data released under CC0.
 - Short quotations from the sources are cited and are not licensed here.
 
